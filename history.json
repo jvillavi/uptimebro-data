@@ -1,0 +1,227 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-24T21:26:32.336748+00:00",
+ "keywords_version": "1.1",
+ "keywords_fingerprint": "4a3e410ef8fd",
+ "days_observed": 1,
+ "first_date": "2026-12-24",
+ "last_date": "2026-12-24",
+ "series": [
+  {
+   "bucket_id": "infrastructure",
+   "label": "Infrastructure",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 19,
+     "total": 100,
+     "share_pct": 19.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "orchestration",
+   "label": "Orchestration",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "cloud",
+   "label": "Cloud",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 2,
+     "total": 100,
+     "share_pct": 2.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "ai_infrastructure",
+   "label": "Ai Infrastructure",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "ai_native",
+   "label": "Ai Native",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "languages",
+   "label": "Languages",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "frameworks",
+   "label": "Frameworks",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "data",
+   "label": "Data",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "observability",
+   "label": "Observability",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  },
+  {
+   "bucket_id": "security",
+   "label": "Security",
+   "points": [
+    {
+     "date": "2026-12-24",
+     "snapshot": "2026-12-24_4",
+     "listings": 5,
+     "total": 100,
+     "share_pct": 5.0
+    }
+   ],
+   "trend": {
+    "n": 1,
+    "slope_pp_per_day": null,
+    "intercept": null,
+    "r_squared": null,
+    "confidence": "insufficient",
+    "note": "n=1: a single observation has no direction."
+   }
+  }
+ ],
+ "caveats": [
+  "Remote OK has no history: the series begins the day collection began.",
+  "Same-day snapshots are collapsed to the latest of that day; intraday re-samples are not independent observations.",
+  "A fit line stops at the last observation and is never extended forward.",
+  "Share of window, not absolute count."
+ ]
+}

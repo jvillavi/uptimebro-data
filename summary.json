@@ -1,0 +1,256 @@
+{
+ "schema_version": "1.0",
+ "keywords_version": "1.1",
+ "keywords_fingerprint": "4a3e410ef8fd",
+ "generated_at": "2026-12-24T21:26:32.334532+00:00",
+ "period": {
+  "snapshot": "2026-12-24",
+  "cadence": "daily"
+ },
+ "sources": [
+  {
+   "id": "remoteok",
+   "name": "Remote OK",
+   "url": "https://remoteok.com",
+   "method": "json_api_v1",
+   "status": "ok",
+   "fetched_at": "2026-12-24T21:26:31.474375+00:00",
+   "http_status": 200,
+   "bytes": 882890
+  }
+ ],
+ "buckets": [
+  {
+   "id": "infrastructure",
+   "label": "Infrastructure",
+   "listings": 19,
+   "share_pct": 19.0
+  },
+  {
+   "id": "security",
+   "label": "Security",
+   "listings": 5,
+   "share_pct": 5.0
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud",
+   "listings": 2,
+   "share_pct": 2.0
+  },
+  {
+   "id": "orchestration",
+   "label": "Orchestration",
+   "listings": 0,
+   "share_pct": 0.0
+  },
+  {
+   "id": "ai_infrastructure",
+   "label": "Ai Infrastructure",
+   "listings": 0,
+   "share_pct": 0.0
+  },
+  {
+   "id": "ai_native",
+   "label": "Ai Native",
+   "listings": 0,
+   "share_pct": 0.0
+  },
+  {
+   "id": "languages",
+   "label": "Languages",
+   "listings": 0,
+   "share_pct": 0.0
+  },
+  {
+   "id": "frameworks",
+   "label": "Frameworks",
+   "listings": 0,
+   "share_pct": 0.0
+  },
+  {
+   "id": "data",
+   "label": "Data",
+   "listings": 0,
+   "share_pct": 0.0
+  },
+  {
+   "id": "observability",
+   "label": "Observability",
+   "listings": 0,
+   "share_pct": 0.0
+  }
+ ],
+ "totals": {
+  "listings_total": 100,
+  "skills": [
+   {
+    "skill": "infrastructure:devops",
+    "count": 19,
+    "share_pct": 19.0
+   },
+   {
+    "skill": "security:infosec",
+    "count": 4,
+    "share_pct": 4.0
+   },
+   {
+    "skill": "security:security engineer",
+    "count": 1,
+    "share_pct": 1.0
+   },
+   {
+    "skill": "infrastructure:systems administrator",
+    "count": 1,
+    "share_pct": 1.0
+   },
+   {
+    "skill": "cloud:gcp",
+    "count": 1,
+    "share_pct": 1.0
+   },
+   {
+    "skill": "cloud:aws",
+    "count": 1,
+    "share_pct": 1.0
+   }
+  ]
+ },
+ "ratios": {
+  "ai_infrastructure_to_ai_native": {
+   "label": "AI infrastructure listings / AI-native listings",
+   "numerator": 0,
+   "denominator": 0,
+   "value": null,
+   "note": "Rising: the bottleneck is operational and infrastructure is scarce. Falling: many can build, fewer can run."
+  }
+ },
+ "regions": [
+  {
+   "id": "us_only",
+   "label": "US Only",
+   "listings": 67,
+   "share_pct": 67.0
+  },
+  {
+   "id": "asia",
+   "label": "Asia",
+   "listings": 8,
+   "share_pct": 8.0
+  },
+  {
+   "id": "unspecified",
+   "label": "Unspecified",
+   "listings": 4,
+   "share_pct": 4.0
+  },
+  {
+   "id": "europe",
+   "label": "Europe",
+   "listings": 4,
+   "share_pct": 4.0
+  },
+  {
+   "id": "uk_only",
+   "label": "UK Only",
+   "listings": 3,
+   "share_pct": 3.0
+  },
+  {
+   "id": "north_america",
+   "label": "North America",
+   "listings": 2,
+   "share_pct": 2.0
+  },
+  {
+   "id": "memphis",
+   "label": "Memphis",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "oceania",
+   "label": "Oceania",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "emea",
+   "label": "EMEA",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "bengaluru",
+   "label": "Bengaluru",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "canada_only",
+   "label": "Canada Only",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "u.s.",
+   "label": "U.S.",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "all_locations",
+   "label": "All Locations",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "calgary",
+   "label": "Calgary",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "beijing",
+   "label": "Beijing",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "worldwide",
+   "label": "Worldwide",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "brazil",
+   "label": "Brazil",
+   "listings": 1,
+   "share_pct": 1.0
+  },
+  {
+   "id": "latin_america",
+   "label": "Latin America",
+   "listings": 1,
+   "share_pct": 1.0
+  }
+ ],
+ "methodology": {
+  "window": "single daily fetch of Remote OK's current listings",
+  "match_sources": [
+   "position",
+   "tags"
+  ],
+  "match_excluded": "description (marketing copy, not requirement)",
+  "metric": "share of listings, not absolute count",
+  "keywords_version": "1.1",
+  "caveats": [
+   "Rolling ~100 entry window; history cannot be backfilled.",
+   "A listing may match several skills; buckets are not exclusive.",
+   "Absence of a skill is not zero demand: the window rolls.",
+   "Single source: biased toward Remote OK's employer mix.",
+   "No seniority weighting in v1."
+  ]
+ },
+ "history_ref": "data/raw/2026-12-24_4.json.gz"
+}
