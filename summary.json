@@ -2,7 +2,7 @@
  "schema_version": "1.0",
  "keywords_version": "1.1",
  "keywords_fingerprint": "4a3e410ef8fd",
- "generated_at": "2026-12-24T22:38:48.872272+00:00",
+ "generated_at": "2026-12-24T22:39:54.044077+00:00",
  "period": {
   "snapshot": "2026-12-24",
   "cadence": "daily"
@@ -14,7 +14,7 @@
    "url": "https://remoteok.com",
    "method": "json_api_v1",
    "status": "ok",
-   "fetched_at": "2026-12-24T22:38:47.868884+00:00",
+   "fetched_at": "2026-12-24T22:39:53.025208+00:00",
    "http_status": 200,
    "bytes": 882929
   }
@@ -252,5 +252,5 @@
    "No seniority weighting in v1."
   ]
  },
- "history_ref": "data/raw/2026-12-24_6.json.gz"
+ "history_ref": "data/raw/2026-12-24_7.json.gz"
 }
