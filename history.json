@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T21:26:32.336748+00:00",
+ "generated_at": "2026-12-24T22:37:36.721069+00:00",
  "keywords_version": "1.1",
  "keywords_fingerprint": "4a3e410ef8fd",
  "days_observed": 1,
@@ -13,7 +13,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 19,
      "total": 100,
      "share_pct": 19.0
@@ -34,7 +34,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
@@ -55,7 +55,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 2,
      "total": 100,
      "share_pct": 2.0
@@ -76,7 +76,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
@@ -97,7 +97,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
@@ -118,7 +118,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
@@ -139,7 +139,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
@@ -160,7 +160,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
@@ -181,7 +181,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
@@ -202,7 +202,7 @@
    "points": [
     {
      "date": "2026-12-24",
-     "snapshot": "2026-12-24_4",
+     "snapshot": "2026-12-24_5",
      "listings": 5,
      "total": 100,
      "share_pct": 5.0
