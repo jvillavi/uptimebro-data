@@ -2,9 +2,9 @@
  "schema_version": "1.0",
  "keywords_version": "1.1",
  "keywords_fingerprint": "4a3e410ef8fd",
- "generated_at": "2026-12-24T22:39:54.044077+00:00",
+ "generated_at": "2026-12-25T22:23:58.513648+00:00",
  "period": {
-  "snapshot": "2026-12-24",
+  "snapshot": "2026-12-25",
   "cadence": "daily"
  },
  "sources": [
@@ -14,29 +14,35 @@
    "url": "https://remoteok.com",
    "method": "json_api_v1",
    "status": "ok",
-   "fetched_at": "2026-12-24T22:39:53.025208+00:00",
+   "fetched_at": "2026-12-25T22:23:57.500870+00:00",
    "http_status": 200,
-   "bytes": 882929
+   "bytes": 868763
   }
  ],
  "buckets": [
   {
    "id": "infrastructure",
    "label": "Infrastructure",
-   "listings": 19,
-   "share_pct": 19.0
+   "listings": 20,
+   "share_pct": 20.0
   },
   {
    "id": "security",
    "label": "Security",
-   "listings": 5,
-   "share_pct": 5.0
+   "listings": 6,
+   "share_pct": 6.0
   },
   {
    "id": "cloud",
    "label": "Cloud",
    "listings": 2,
    "share_pct": 2.0
+  },
+  {
+   "id": "languages",
+   "label": "Languages",
+   "listings": 1,
+   "share_pct": 1.0
   },
   {
    "id": "orchestration",
@@ -53,12 +59,6 @@
   {
    "id": "ai_native",
    "label": "Ai Native",
-   "listings": 0,
-   "share_pct": 0.0
-  },
-  {
-   "id": "languages",
-   "label": "Languages",
    "listings": 0,
    "share_pct": 0.0
   },
@@ -86,8 +86,8 @@
   "skills": [
    {
     "skill": "infrastructure:devops",
-    "count": 19,
-    "share_pct": 19.0
+    "count": 20,
+    "share_pct": 20.0
    },
    {
     "skill": "security:infosec",
@@ -96,6 +96,11 @@
    },
    {
     "skill": "security:security engineer",
+    "count": 2,
+    "share_pct": 2.0
+   },
+   {
+    "skill": "languages:python",
     "count": 1,
     "share_pct": 1.0
    },
@@ -129,26 +134,20 @@
   {
    "id": "us_only",
    "label": "US Only",
-   "listings": 67,
-   "share_pct": 67.0
+   "listings": 71,
+   "share_pct": 71.0
   },
   {
    "id": "asia",
    "label": "Asia",
-   "listings": 8,
-   "share_pct": 8.0
-  },
-  {
-   "id": "unspecified",
-   "label": "Unspecified",
-   "listings": 4,
-   "share_pct": 4.0
+   "listings": 7,
+   "share_pct": 7.0
   },
   {
    "id": "europe",
    "label": "Europe",
-   "listings": 4,
-   "share_pct": 4.0
+   "listings": 5,
+   "share_pct": 5.0
   },
   {
    "id": "uk_only",
@@ -157,10 +156,22 @@
    "share_pct": 3.0
   },
   {
-   "id": "north_america",
-   "label": "North America",
+   "id": "unspecified",
+   "label": "Unspecified",
+   "listings": 3,
+   "share_pct": 3.0
+  },
+  {
+   "id": "worldwide",
+   "label": "Worldwide",
    "listings": 2,
    "share_pct": 2.0
+  },
+  {
+   "id": "north_america",
+   "label": "North America",
+   "listings": 1,
+   "share_pct": 1.0
   },
   {
    "id": "memphis",
@@ -209,30 +220,6 @@
    "label": "Calgary",
    "listings": 1,
    "share_pct": 1.0
-  },
-  {
-   "id": "beijing",
-   "label": "Beijing",
-   "listings": 1,
-   "share_pct": 1.0
-  },
-  {
-   "id": "worldwide",
-   "label": "Worldwide",
-   "listings": 1,
-   "share_pct": 1.0
-  },
-  {
-   "id": "brazil",
-   "label": "Brazil",
-   "listings": 1,
-   "share_pct": 1.0
-  },
-  {
-   "id": "latin_america",
-   "label": "Latin America",
-   "listings": 1,
-   "share_pct": 1.0
   }
  ],
  "methodology": {
@@ -252,5 +239,5 @@
    "No seniority weighting in v1."
   ]
  },
- "history_ref": "data/raw/2026-12-24_7.json.gz"
+ "history_ref": "data/raw/2026-12-25.json.gz"
 }

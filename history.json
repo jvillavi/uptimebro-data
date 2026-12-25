@@ -1,11 +1,11 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-24T22:39:54.046379+00:00",
+ "generated_at": "2026-12-25T22:23:58.517253+00:00",
  "keywords_version": "1.1",
  "keywords_fingerprint": "4a3e410ef8fd",
- "days_observed": 1,
+ "days_observed": 2,
  "first_date": "2026-12-24",
- "last_date": "2026-12-24",
+ "last_date": "2026-12-25",
  "series": [
   {
    "bucket_id": "infrastructure",
@@ -17,15 +17,22 @@
      "listings": 19,
      "total": 100,
      "share_pct": 19.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 20,
+     "total": 100,
+     "share_pct": 20.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
-    "r_squared": null,
+    "n": 2,
+    "slope_pp_per_day": 1.0,
+    "intercept": 19.0,
+    "r_squared": 1.0,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -38,15 +45,22 @@
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
+    "n": 2,
+    "slope_pp_per_day": 0.0,
+    "intercept": 0.0,
     "r_squared": null,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -59,15 +73,22 @@
      "listings": 2,
      "total": 100,
      "share_pct": 2.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 2,
+     "total": 100,
+     "share_pct": 2.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
+    "n": 2,
+    "slope_pp_per_day": 0.0,
+    "intercept": 2.0,
     "r_squared": null,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -80,15 +101,22 @@
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
+    "n": 2,
+    "slope_pp_per_day": 0.0,
+    "intercept": 0.0,
     "r_squared": null,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -101,15 +129,22 @@
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
+    "n": 2,
+    "slope_pp_per_day": 0.0,
+    "intercept": 0.0,
     "r_squared": null,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -122,15 +157,22 @@
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 1,
+     "total": 100,
+     "share_pct": 1.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
-    "r_squared": null,
+    "n": 2,
+    "slope_pp_per_day": 1.0,
+    "intercept": 0.0,
+    "r_squared": 1.0,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -143,15 +185,22 @@
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
+    "n": 2,
+    "slope_pp_per_day": 0.0,
+    "intercept": 0.0,
     "r_squared": null,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -164,15 +213,22 @@
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
+    "n": 2,
+    "slope_pp_per_day": 0.0,
+    "intercept": 0.0,
     "r_squared": null,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -185,15 +241,22 @@
      "listings": 0,
      "total": 100,
      "share_pct": 0.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 0,
+     "total": 100,
+     "share_pct": 0.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
+    "n": 2,
+    "slope_pp_per_day": 0.0,
+    "intercept": 0.0,
     "r_squared": null,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   },
   {
@@ -206,15 +269,22 @@
      "listings": 5,
      "total": 100,
      "share_pct": 5.0
+    },
+    {
+     "date": "2026-12-25",
+     "snapshot": "2026-12-25",
+     "listings": 6,
+     "total": 100,
+     "share_pct": 6.0
     }
    ],
    "trend": {
-    "n": 1,
-    "slope_pp_per_day": null,
-    "intercept": null,
-    "r_squared": null,
+    "n": 2,
+    "slope_pp_per_day": 1.0,
+    "intercept": 5.0,
+    "r_squared": 1.0,
     "confidence": "insufficient",
-    "note": "n=1: a single observation has no direction."
+    "note": "n=2: below 3; a line through 2 points is arithmetic, not evidence."
    }
   }
  ],
